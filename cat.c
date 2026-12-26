@@ -1,4 +1,4 @@
-
+//THIS IS AN MVP NOT THE FINAL RESULT
 #include <stdio.h>
 #include <string.h>
 int main(int argc, char *argv[]){
